@@ -1,4 +1,4 @@
-# John David Christopher
+# Kontham John David Christopher
 
 ### Core Areas of Interest
 - Machine Learning & Intelligent Systems
